@@ -1,5 +1,4 @@
 :toc:
-:sectanchors:
 :idprefix: 
 :idseparator: -
 ifndef::env-github[:numbered:]
