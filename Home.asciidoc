@@ -1,9 +1,12 @@
+:toc:
+:toc-placement: preamble
 :sectanchors:
 :idprefix: 
 :idseparator: -
 :numbered:
-:toc:
-:toc-placement!:
+
+
+= Book
 
 == Hayda
 
