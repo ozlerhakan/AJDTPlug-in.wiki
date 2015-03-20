@@ -1,6 +1,7 @@
 :sectanchors:
 :idprefix: 
 :idseparator: -
+:numbered:
 :toc:
 :toc-placement!:
 
