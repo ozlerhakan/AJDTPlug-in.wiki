@@ -2,7 +2,7 @@
 :sectanchors:
 :idprefix: 
 :idseparator: -
-:numbered:
+ifndef::env-github[:numbered:]
 
 
 = Book
