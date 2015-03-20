@@ -1,6 +1,8 @@
 :sectanchors:
 :idprefix: 
 :idseparator: -
+:toc:
+:toc-placement!:
 
 == Hayda
 
